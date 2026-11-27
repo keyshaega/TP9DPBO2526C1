@@ -1,0 +1,6 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Data Kandidat</title><link rel="stylesheet" href="assets/style.css"></head>
+<body><div class="app"><aside class="sidebar"><div class="brand">HR<span>Desk</span></div><p class="side-label">MENU UTAMA</p><a class="nav active" href="index.php?modul=kandidat">Data Kandidat</a><a class="nav" href="index.php?modul=lowongan">Data Lowongan</a><div class="side-note">Sistem Manajemen Rekrutmen</div></aside>
+<main class="main"><header><div><p class="eyebrow">REKRUTMEN / KANDIDAT</p><h1>Daftar Kandidat</h1><p class="sub">Kelola data pelamar dan hasil seleksi kandidat.</p></div><a class="button" href="index.php?modul=kandidat&aksi=form_tambah">+ Tambah Kandidat</a></header>
+<section class="panel"><div class="panel-top"><div><h2>Data Kandidat Karyawan</h2><p>Urutan berdasarkan skor tes tertinggi</p></div><span class="counter">{{TOTAL_DATA}} kandidat</span></div>
+<div class="table-wrap"><table><thead><tr><th>No</th><th>Nama</th><th>Posisi Dilamar</th><th>Domisili</th><th>Skor Tes</th><th>Pengalaman</th><th>Aksi</th></tr></thead><tbody>{{TABLE_ROWS}}</tbody></table></div></section><footer>HRDesk · Modul Praktikum DPBO MVP</footer></main></div></body></html>
